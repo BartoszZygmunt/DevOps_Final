@@ -1,0 +1,15 @@
+aws_region            = "eu-central-1"
+project_name          = "goit-devops-final"
+environment           = "dev"
+db_password           = "Final_DbPass_2026!"
+git_repository_url    = "https://github.com/BartoszZygmunt/DevOps_Final.git"
+git_repository_branch = "main"
+charts_repo_path      = "charts/django-app"
+git_username          = "BartoszZygmunt"
+git_token             = "your_github_token_here_blebleble"
+
+tags = {
+  Course      = "DevOps"
+  Owner       = "BartoszZygmunt"
+  Environment = "dev"
+}

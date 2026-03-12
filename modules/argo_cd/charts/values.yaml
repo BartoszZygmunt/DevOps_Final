@@ -1,0 +1,7 @@
+applications:
+  - name: django-app
+    repoURL: https://github.com/BartoszZygmunt/DevOps_Final.git
+    path: charts/django-app
+    targetRevision: main
+    namespace: app
+repositories: []

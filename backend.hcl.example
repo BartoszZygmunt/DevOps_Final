@@ -1,0 +1,5 @@
+bucket         = "final-tfstate-euc1-2026"
+key            = "envs/dev/final-project/terraform.tfstate"
+region         = "eu-central-1"
+dynamodb_table = "tf-locks-final-project"
+encrypt        = true
